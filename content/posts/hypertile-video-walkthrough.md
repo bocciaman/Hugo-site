@@ -15,7 +15,7 @@ tags:
   - Video
   - Indie Apps
 draft: false
-youtube_id: "e4Ck9UkNLcI"
+youtube_id: "fmpA0BRDVqg"
 ---
 
 When I [launched Hypertile](/hypertile-tiling-window-manager-for-mac/), the question I got most was simple: what does it actually look like when you use it? So I recorded a full walkthrough, from a messy desktop to every layout and shortcut.
@@ -24,7 +24,7 @@ When I [launched Hypertile](/hypertile-tiling-window-manager-for-mac/), the ques
 
 ## Video
 
-{{< youtube e4Ck9UkNLcI >}}
+{{< youtube fmpA0BRDVqg >}}
 
 ## Why I built it
 
@@ -45,16 +45,16 @@ For years I arranged my windows by hand, and used Moom with AppleScript to get c
 - 0:00 Why I built Hypertile
 - 2:53 Before & after
 - 4:01 Setup
-- 4:42 Layouts: Dwindle
-- 6:07 Master
-- 7:04 Columns
-- 7:48 Grid & switching layouts
-- 8:40 Keyboard shortcuts
-- 9:26 Using the mouse
-- 10:04 Workspaces
-- 10:52 Dialogs, floating & pausing
-- 12:32 Settings
-- 13:33 Price & free trial
+- 4:45 Layouts: Dwindle
+- 6:10 Master
+- 7:08 Columns
+- 7:52 Grid & switching layouts
+- 8:43 Keyboard shortcuts
+- 9:30 Using the mouse
+- 10:07 Workspaces
+- 10:56 Dialogs, floating & pausing
+- 12:31 Settings
+- 13:32 Price & free trial
 
 ## Try it
 
