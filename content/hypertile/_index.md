@@ -6,12 +6,12 @@ draft: false
 
 icon: "/images/hypertile/icon.png"
 tagline: "A tiling window manager for Mac. Every window finds its place, and you never reach for the mouse."
-platforms: "For Mac · macOS 14 Sonoma or later · $4.99, one-time purchase"
+platforms: "For Mac · macOS 14 Sonoma or later · $9.99, one-time purchase"
 # Note: sold directly, not on the Mac App Store — sandboxing blocks the Accessibility APIs
 # a window manager needs, so the App Store route is closed to apps like this.
-cta: "Buy Hypertile — $4.99"
+cta: "Buy Hypertile — $9.99"
 cta_soon: "Coming soon"
-cta_note: "Free 14-day trial · One-time purchase · macOS 14 Sonoma or later · Signed and notarized by Apple"
+cta_note: "[Download the free 14-day trial](https://github.com/bocciaman/hypertile-releases/releases/download/v0.3.1/Hypertile-0.3.1.dmg) · One-time purchase · macOS 14 Sonoma or later · Signed and notarized by Apple"
 buy_url: "https://get.abanwar.com/l/hypertile"
 notify_url: "/subscribe/"
 notify_text: "Get notified when it launches →"

@@ -102,7 +102,7 @@ It runs on macOS 14 Sonoma or later, on both Apple Silicon and Intel Macs. One t
 
 ## Price
 
-Hypertile is **$4.99, once**. There's no subscription, and updates are included. You can try every feature free for **14 days** before you decide.
+Hypertile is **$9.99, once**. There's no subscription, and updates are included. You can try every feature free for **14 days** before you decide.
 
 [Get Hypertile](https://get.abanwar.com/l/hypertile)
 

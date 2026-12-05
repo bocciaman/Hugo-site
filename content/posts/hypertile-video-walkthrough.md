@@ -58,7 +58,7 @@ For years I arranged my windows by hand, and used Moom with AppleScript to get c
 
 ## Try it
 
-Hypertile runs on macOS 14 Sonoma or later. It's **free for 14 days**, then **$4.99, once**, with no subscription and free updates.
+Hypertile runs on macOS 14 Sonoma or later. It's **free for 14 days**, then **$9.99, once**, with no subscription and free updates.
 
 [Get Hypertile](https://bocciaman.gumroad.com/l/hypertile)
 
