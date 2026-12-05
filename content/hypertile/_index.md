@@ -1,6 +1,6 @@
 ---
 title: "Hypertile"
-description: "Hypertile is a keyboard-driven tiling window manager for Mac, inspired by Hyprland. Windows tile themselves, with nine instant workspaces, scratchpads and saved layouts."
+description: "Hypertile is a keyboard-driven tiling window manager for Mac, inspired by Hyprland. Windows tile themselves, with nine instant workspaces and saved layouts."
 layout: hypertile
 draft: false
 
@@ -28,9 +28,6 @@ features:
   - emoji: "⌨️"
     title: "Keyboard first"
     text: "Focus, swap, resize, float and go full screen without touching the mouse. Prefer the mouse? Hold <kbd>⌥</kbd> and drag anywhere in a window."
-  - emoji: "📝"
-    title: "Scratchpads"
-    text: "Summon an app like Notes over whatever you're doing with one key, then tuck it away again. Your tiles never move."
   - emoji: "💾"
     title: "Saved layouts & automation"
     text: "Save your whole setup and bring it back in one step. Works with AppleScript, Shortcuts, Alfred and Keyboard Maestro — Moom scripts carry over."
