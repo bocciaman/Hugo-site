@@ -21,7 +21,7 @@ hero_alt: "Three app windows tiled side by side with a glowing border around the
 features:
   - emoji: "🪟"
     title: "Windows that tile themselves"
-    text: "Open an app and it slots into place — no dragging, no resizing. Choose dwindle, master or columns, with clean gaps between every window."
+    text: "Open an app and it slots into place — no dragging, no resizing. Choose dwindle, master, columns or grid, with clean gaps between every window."
   - emoji: "⚡️"
     title: "Nine instant workspaces"
     text: "Jump between workspaces with <kbd>⌥</kbd> <kbd>1</kbd>–<kbd>9</kbd> and send windows along with <kbd>⌥</kbd> <kbd>⇧</kbd>. No sliding animations, no waiting."
