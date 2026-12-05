@@ -119,7 +119,7 @@ If you'd rather not edit a file, the Shortcuts tab in Settings lists every bindi
 
 ## Try them yourself
 
-The fastest way to learn these is to use them for a day. You can [download the free 14-day trial](https://github.com/bocciaman/hypertile-releases/releases/download/v0.3.1/Hypertile-0.3.1.dmg), with every feature included. After that, Hypertile is **$9.99, once**.
+The fastest way to learn these is to use them for a day. You can [download the free 14-day trial](https://github.com/bocciaman/hypertile-releases/releases/latest/download/Hypertile.dmg), with every feature included. After that, Hypertile is **$9.99, once**.
 
 [Get Hypertile](https://bocciaman.gumroad.com/l/hypertile)
 

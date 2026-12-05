@@ -11,7 +11,7 @@ platforms: "For Mac · macOS 14 Sonoma or later · $9.99, one-time purchase"
 # a window manager needs, so the App Store route is closed to apps like this.
 cta: "Buy Hypertile — $9.99"
 cta_soon: "Coming soon"
-cta_note: "[Download the free 14-day trial](https://github.com/bocciaman/hypertile-releases/releases/download/v0.3.1/Hypertile-0.3.1.dmg) · One-time purchase · macOS 14 Sonoma or later · Signed and notarized by Apple"
+cta_note: "[Download the free 14-day trial](https://github.com/bocciaman/hypertile-releases/releases/latest/download/Hypertile.dmg) · One-time purchase · macOS 14 Sonoma or later · Signed and notarized by Apple"
 buy_url: "https://get.abanwar.com/l/hypertile"
 notify_url: "/subscribe/"
 notify_text: "Get notified when it launches →"

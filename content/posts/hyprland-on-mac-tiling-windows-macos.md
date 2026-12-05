@@ -91,7 +91,7 @@ The trade-offs are honest ones: Hypertile costs $9.99 while the others are free,
 
 ## Try it
 
-You can [download the free 14-day trial](https://github.com/bocciaman/hypertile-releases/releases/download/v0.3.1/Hypertile-0.3.1.dmg). Every feature works during the trial. If it fits, Hypertile is **$9.99, once**, with no subscription.
+You can [download the free 14-day trial](https://github.com/bocciaman/hypertile-releases/releases/latest/download/Hypertile.dmg). Every feature works during the trial. If it fits, Hypertile is **$9.99, once**, with no subscription.
 
 [Get Hypertile](https://bocciaman.gumroad.com/l/hypertile)
 
