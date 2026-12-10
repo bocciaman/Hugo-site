@@ -5,6 +5,7 @@ description: "Hyprland doesn't run on macOS, but you can get the same tiling fee
 date: 2026-12-04
 url: /hyprland-on-mac-tiling-windows-macos/
 image: /images/hypertile/hero.jpg
+youtube_id: "fmpA0BRDVqg"
 categories:
   - Apps
   - macOS
@@ -19,6 +20,8 @@ tags:
   - Rectangle
 draft: false
 ---
+
+{{< youtube fmpA0BRDVqg >}}
 
 If you've used Hyprland on Linux, the Mac feels slow by comparison. New windows land on top of each other, nothing arranges itself, and you spend the day dragging corners. So the obvious search is "Hyprland on Mac."
 
