@@ -85,20 +85,6 @@ Finally, Claude helped me set up App Store Connect in Chrome, add an internal te
 
 No, not to follow along. I described what I wanted in plain English, tested on my iPhone, and asked for changes when something wasn't right. What helps is knowing what you want the app to do and keeping the first version small. You do need a Mac and an Apple Developer account to put an app on your own iPhone through TestFlight.
 
-## Chapters
-
-- 0:00 Intro
-- 0:17 Why I wanted a mindfulness bell
-- 1:18 The idea
-- 2:44 Kick-off
-- 3:43 The first bell
-- 5:06 The 64-notification limit
-- 6:17 Focus runs it
-- 7:31 Shortcuts & Siri
-- 8:44 The icon & the look
-- 10:10 Shipping to TestFlight
-- 12:03 What's next
-
 ## More apps I've built
 
 - [Legi](https://apps.apple.com/us/app/legi-reading-log/id6832634207), a private reading log for iPhone. [Read the launch post](/legi-reading-log-is-on-the-app-store/).
