@@ -45,7 +45,15 @@
 {{ else }}
 <meta property="og:image" content="{{ "/img/logo.png" | absURL }}" />
 {{ end }}
+<meta property="og:image:alt" content="{{ with .Params.image_alt }}{{ . }}{{ else }}{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}{{ end }}" />
 <meta property="og:site_name" content="{{ site.Title }}" />
+{{ if and .IsPage (not .PublishDate.IsZero) }}
+<meta property="article:published_time" content="{{ .PublishDate.Format "2006-01-02T15:04:05Z07:00" }}" />
+<meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}" />
+<meta property="article:author" content="{{ site.Params.author }}" />
+{{ range .Params.tags }}<meta property="article:tag" content="{{ . }}" />
+{{ end }}
+{{ end }}
 
 {{ "<!-- Twitter Card -->" | safeHTML }}
 <meta name="twitter:card" content="summary_large_image" />
@@ -74,6 +82,28 @@
   "embedUrl" (printf "https://www.youtube.com/embed/%s" .)
   "contentUrl" (printf "https://www.youtube.com/watch?v=%s" .)
 }}
+{{ with $.Params.image }}
+{{ $videoObj = merge $videoObj (dict "thumbnailUrl" (slice (. | absURL) (printf "https://img.youtube.com/vi/%s/maxresdefault.jpg" $.Params.youtube_id))) }}
+{{ end }}
+{{ with $.Params.video_duration }}
+{{ $videoObj = merge $videoObj (dict "duration" (printf "PT%dM%dS" (div (int .) 60) (mod (int .) 60))) }}
+{{ end }}
+{{/* Chapters as Clip markup, so Google can show "key moments" for the embedded video. */}}
+{{ with $.Params.video_chapters }}
+{{ $vid := $.Params.youtube_id }}
+{{ $total := int ($.Params.video_duration | default 0) }}
+{{ $clips := slice }}
+{{ $n := len . }}
+{{ range $i, $c := . }}
+{{ $start := int $c.start }}
+{{ $end := $total }}
+{{ if lt (add $i 1) $n }}{{ $end = int (index $.Params.video_chapters (add $i 1)).start }}{{ end }}
+{{ $clip := dict "@type" "Clip" "name" $c.title "startOffset" $start "url" (printf "https://www.youtube.com/watch?v=%s&t=%d" $vid $start) }}
+{{ if gt $end $start }}{{ $clip = merge $clip (dict "endOffset" $end) }}{{ end }}
+{{ $clips = $clips | append $clip }}
+{{ end }}
+{{ $videoObj = merge $videoObj (dict "hasPart" $clips) }}
+{{ end }}
 <script type="application/ld+json">{{ $videoObj | jsonify | safeJS }}</script>
 {{ end }}
 {{ $desc := "" }}{{ with .Params.description }}{{ $desc = . }}{{ else }}{{ $desc = .Summary | plainify | truncate 160 }}{{ end }}
@@ -107,6 +137,24 @@
   "name": {{ site.Title | jsonify }},
   "url": {{ site.BaseURL | jsonify }},
   "description": {{ site.Params.description | jsonify }}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ "author/a-b-anwar/" | absURL | jsonify }},
+  "name": {{ site.Params.author | jsonify }},
+  "url": {{ site.BaseURL | jsonify }},
+  "image": {{ "/img/logo.png" | absURL | jsonify }},
+  "sameAs": [
+    "https://www.youtube.com/@AutomationMaestro",
+    "https://x.com/bocciaman",
+    "https://www.instagram.com/bocciaman/",
+    "https://github.com/bocciaman",
+    "https://bocciaman.gumroad.com",
+    "https://www.etsy.com/shop/DigitalStudioByAB"
+  ]
 }
 </script>
 {{ end }}
