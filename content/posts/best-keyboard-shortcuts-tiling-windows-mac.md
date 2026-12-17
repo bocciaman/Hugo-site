@@ -14,7 +14,7 @@ tags:
   - Window Management
   - Tiling
   - Productivity
-draft: false
+draft: true
 ---
 
 The whole point of a tiling window manager is that you stop reaching for the mouse. Windows arrange themselves, and a handful of shortcuts covers everything else: moving focus, swapping windows, resizing, and jumping between workspaces.

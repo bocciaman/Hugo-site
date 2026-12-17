@@ -15,3 +15,15 @@ NODE_VERSION = "22"
   to = "https://github.com/bocciaman/hypertile-releases/releases/latest/download/appcast.xml"
   status = 301
   force = true
+
+# Two tiling posts were taken down on Dec 16, 2026. Send anyone arriving from search or an old
+# link to the Hypertile walkthrough instead of a 404.
+[[redirects]]
+  from = "/hyprland-on-mac-tiling-windows-macos/"
+  to = "/hypertile-video-walkthrough/"
+  status = 301
+
+[[redirects]]
+  from = "/best-keyboard-shortcuts-tiling-windows-mac/"
+  to = "/hypertile-video-walkthrough/"
+  status = 301
